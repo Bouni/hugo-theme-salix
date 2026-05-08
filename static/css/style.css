@@ -2,41 +2,52 @@
   --green-1: #2eca0e;
   --green-2: #78c867;
   --tag-bg: #dbdbdb;
-  --tag-text: #404040; 
+  --tag-text: #404040;
 }
 
 /* montserrat-300 - latin */
 @font-face {
-  font-family: 'Montserrat';
+  font-family: "Montserrat";
   font-style: normal;
   font-weight: 300;
-  src: url('../fonts/montserrat-v15-latin-300.eot'); /* IE9 Compat Modes */
-  src: local(''),
-       url('../fonts/montserrat-v15-latin-300.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
-       url('../fonts/montserrat-v15-latin-300.woff2') format('woff2'), /* Super Modern Browsers */
-       url('../fonts/montserrat-v15-latin-300.woff') format('woff'), /* Modern Browsers */
-       url('../fonts/montserrat-v15-latin-300.ttf') format('truetype'), /* Safari, Android, iOS */
-       url('../fonts/montserrat-v15-latin-300.svg#Montserrat') format('svg'); /* Legacy iOS */
+  src: url("../fonts/montserrat-v15-latin-300.eot"); /* IE9 Compat Modes */
+  src:
+    local(""),
+    url("../fonts/montserrat-v15-latin-300.eot?#iefix")
+      format("embedded-opentype"),
+    /* IE6-IE8 */ url("../fonts/montserrat-v15-latin-300.woff2") format("woff2"),
+    /* Super Modern Browsers */ url("../fonts/montserrat-v15-latin-300.woff")
+      format("woff"),
+    /* Modern Browsers */ url("../fonts/montserrat-v15-latin-300.ttf")
+      format("truetype"),
+    /* Safari, Android, iOS */
+      url("../fonts/montserrat-v15-latin-300.svg#Montserrat") format("svg"); /* Legacy iOS */
 }
 
 /* montserrat-regular - latin */
 @font-face {
-  font-family: 'Montserrat';
+  font-family: "Montserrat";
   font-style: normal;
   font-weight: 400;
-  src: url('../fonts/montserrat-v15-latin-regular.eot'); /* IE9 Compat Modes */
-  src: local(''),
-       url('../fonts/montserrat-v15-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
-       url('../fonts/montserrat-v15-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
-       url('../fonts/montserrat-v15-latin-regular.woff') format('woff'), /* Modern Browsers */
-       url('../fonts/montserrat-v15-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
-       url('../fonts/montserrat-v15-latin-regular.svg#Montserrat') format('svg'); /* Legacy iOS */
+  src: url("../fonts/montserrat-v15-latin-regular.eot"); /* IE9 Compat Modes */
+  src:
+    local(""),
+    url("../fonts/montserrat-v15-latin-regular.eot?#iefix")
+      format("embedded-opentype"),
+    /* IE6-IE8 */ url("../fonts/montserrat-v15-latin-regular.woff2")
+      format("woff2"),
+    /* Super Modern Browsers */
+      url("../fonts/montserrat-v15-latin-regular.woff") format("woff"),
+    /* Modern Browsers */ url("../fonts/montserrat-v15-latin-regular.ttf")
+      format("truetype"),
+    /* Safari, Android, iOS */
+      url("../fonts/montserrat-v15-latin-regular.svg#Montserrat") format("svg"); /* Legacy iOS */
 }
 
 body {
   line-height: 1;
-  font-size: 15px/1.3em; 
-  font-family: 'Montserrat', sans-serif;
+  font-size: 15px/1.3em;
+  font-family: "Montserrat", sans-serif;
   color: #404040;
   background-color: white;
   line-height: 1.75;
@@ -77,19 +88,22 @@ table {
   /*line-height: 1.5em;*/
 }
 
-th, td {
+th,
+td {
   text-align: left;
   padding-right: 20px;
   vertical-align: top;
 }
 
-table td, td {
+table td,
+td {
   border-spacing: none;
   border-style: solid;
   padding: 10px 15px;
   border-width: 1px 0 0 0;
 }
-thead th, th {
+thead th,
+th {
   text-align: left;
   padding: 10px 15px;
   height: 20px;
@@ -101,11 +115,11 @@ thead th, th {
   border: 1px solid #dadadc;
 }
 
-tr>td {
+tr > td {
   border: 1px solid #dadadc;
 }
 
-tr:nth-child(odd)>td {
+tr:nth-child(odd) > td {
   background: #fcfcfc;
 }
 
@@ -122,16 +136,16 @@ p {
 .markdown-image img {
   max-width: 100%;
 }
-.anchor { 
-  font-size: 100%; 
-  visibility: hidden; 
-  color:silver;
+.anchor {
+  font-size: 100%;
+  visibility: hidden;
+  color: silver;
 }
 h1:hover a,
 h2:hover a,
 h3:hover a,
-h4:hover a { 
-  visibility: visible
+h4:hover a {
+  visibility: visible;
 }
 .highlight pre {
   padding: 7px;
@@ -144,7 +158,13 @@ h4:hover a {
 }
 
 p code {
-  font-family: SFMono-Regular, Consolas, Liberation Mono, Menlo, Courier, monospace;
+  font-family:
+    SFMono-Regular,
+    Consolas,
+    Liberation Mono,
+    Menlo,
+    Courier,
+    monospace;
   font-size: inherit;
   background-color: rgba(0, 0, 0, 0.06);
   padding: 0 2px;
@@ -160,15 +180,20 @@ pre {
   padding: 0 2px;
   /*border: 1px solid rgba(0, 0, 0, 0.08);*/
   /*border-radius: 2px 2px;*/
-word-wrap: break-word;
-  white-space: pre-wrap;  
+  word-wrap: break-word;
+  white-space: pre-wrap;
   font-size: 0.9em;
 }
 
 pre code {
-  font-family: SFMono-Regular, Consolas, Liberation Mono, Menlo, Courier, monospace;
+  font-family:
+    SFMono-Regular,
+    Consolas,
+    Liberation Mono,
+    Menlo,
+    Courier,
+    monospace;
 }
-
 
 /* navigation */
 
@@ -205,7 +230,7 @@ nav.navigation a.button {
 }
 
 svg:hover {
-  fill: var(--green-1);   
+  fill: var(--green-1);
 }
 
 @media (max-width: 700px) {
@@ -261,7 +286,7 @@ svg:hover {
 #footer .split:hover path {
   fill: #ff3356;
   transition: 0.7s ease-out;
-  cursor: pointer;;
+  cursor: pointer;
 }
 
 #social a {
@@ -426,7 +451,6 @@ svg:hover {
   color: var(--green-1);
 }
 
-
 #archive {
   max-width: 880px;
   margin: 0 auto;
@@ -438,7 +462,7 @@ svg:hover {
 }
 
 #archive .group {
-  margin: 24px auto; 
+  margin: 24px auto;
 }
 #archive .group .key {
   font-size: 20px;
@@ -458,7 +482,7 @@ svg:hover {
   display: inline;
 }
 #archive .group .value .title a {
-  color:#404040;
+  color: #404040;
 }
 #archive .group .value .title a:hover {
   color: var(--green-1);
@@ -558,3 +582,78 @@ svg:hover {
   top: 1px;
   color: #bbb;
 }
+
+/* Container Base */
+.gh-blockquote {
+    padding: 0.75rem 1rem;
+    margin: 1.5rem 0;
+    border-left: 0.25rem solid;
+    border-radius: 0.375rem;
+}
+
+/* Header with SVG and Text */
+.gh-blockquote-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+}
+
+.gh-blockquote-title svg {
+    flex-shrink: 0;
+}
+
+/* Content Area */
+.gh-blockquote-content {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.gh-blockquote-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Colors - Vibrant Theme */
+
+/* Note - Blue */
+.gh-blockquote-note {
+    border-color: #3B82F6;
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+}
+.gh-blockquote-note .gh-blockquote-title { color: #1D4ED8; }
+
+/* Tip - Green */
+.gh-blockquote-tip {
+    border-color: #22C55E;
+    background-color: #DCFCE7;
+    color: #14532D;
+}
+.gh-blockquote-tip .gh-blockquote-title { color: #15803D; }
+
+/* Important - Purple */
+.gh-blockquote-important {
+    border-color: #A855F7;
+    background-color: #F3E8FF;
+    color: #581C87;
+}
+.gh-blockquote-important .gh-blockquote-title { color: #7E22CE; }
+
+/* Warning - Yellow */
+.gh-blockquote-warning {
+    border-color: #EAB308;
+    background-color: #FEF9C3;
+    color: #713F12;
+}
+.gh-blockquote-warning .gh-blockquote-title { color: #A16207; }
+
+/* Caution - Red */
+.gh-blockquote-caution {
+    border-color: #EF4444;
+    background-color: #FEE2E2;
+    color: #7F1D1D;
+}
+.gh-blockquote-caution .gh-blockquote-title { color: #B91C1C; }
