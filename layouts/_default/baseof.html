@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ $.Site.Language.Locale | default "en" }}">
   <head>
-    <title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
+    <title>{{ block "title" . }}{{ if not .IsHome }}{{ with .Title }}{{ . }} | {{ end }}{{ end }}{{ .Site.Title }}{{ end }}</title>
 
     {{ partialCached "head.html" . }}
 

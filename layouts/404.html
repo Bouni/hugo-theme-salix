@@ -13,7 +13,6 @@
       {{ else }}
           <div>The content you're looking for doesn't seem to exist.</div>
       {{ end }}
-    </div>
   </div>
 
   {{ with .Site.Params.readMore }}
@@ -25,9 +24,8 @@
   
 
 
-    {{ $pages := .Site.RegularPages }}
-    {{ $paginator := .Paginate ($pages) }}
-    {{ range $paginator.Pages }}
+    {{ $count := .Site.Params.readMoreCount | default 10 }}
+    {{ range first $count .Site.RegularPages.ByDate.Reverse }}
         {{ $title := .Title }}
         {{ $date := dateFormat "2006-01-02" .Date }}
         <section class="item">
