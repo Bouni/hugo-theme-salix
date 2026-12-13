@@ -20,7 +20,8 @@
     document.documentElement.setAttribute("data-theme", t);
   })();
 </script>
-<link rel="stylesheet" href={{ "/css/style.css" | relURL }}>
+{{ $style := resources.Get "css/style.css" | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
 <link rel="stylesheet" href={{ "/css/featherlight.min.css" | relURL }}>
 <link rel="shortcut icon" href={{ "/images/favicon.ico" | relURL }} type="image/x-icon" />
 
