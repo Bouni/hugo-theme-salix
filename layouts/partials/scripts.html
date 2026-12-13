@@ -18,7 +18,9 @@
       });
     }
     // follow OS setting changes as long as the user hasn't picked a theme explicitly
-    if (window.matchMedia) {
+    // and the site doesn't force a default theme
+    var defaultTheme = {{ .Site.Params.defaultTheme | default "auto" }};
+    if (window.matchMedia && defaultTheme !== "light" && defaultTheme !== "dark") {
       window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function (e) {
         var stored = null;
         try { stored = localStorage.getItem("theme"); } catch (err) {}
